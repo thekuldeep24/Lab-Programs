@@ -35,9 +35,9 @@ BTech-CSE-Lab-Programs/
 - Make revision and reference easier.
 - Track learning and programming progress.
 
-## 👨‍💻 Author
+## Creator
 
-**Kuldeep Yaduvanshi**
+**Students**
 
 B.Tech – Computer Science and Engineering  
 3rd Semester
