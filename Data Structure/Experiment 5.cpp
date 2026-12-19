@@ -52,7 +52,7 @@ public:
         {
             cout << items[front] << " deleted from queue" << endl;
             front++;
-            // Optional improvement: jab queue khali ho jaye to indices reset karna
+            // Reset indices when queue becomes empty
             if (front > rear)
             {
                 front = -1;

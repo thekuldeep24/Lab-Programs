@@ -1,3 +1,6 @@
+// Experiment No. - 4
+// Aim: Write a program to implement Stack using Array.
+
 #include <iostream>
 using namespace std;
 

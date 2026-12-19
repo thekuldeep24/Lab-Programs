@@ -136,7 +136,7 @@ int main()
         case 2:
             cout << "Enter value to insert: ";
             cin >> value;
-            insertAtEnd(head, value); // Fixed: Image me 'insertAtBeginningEnd' likha tha
+            insertAtEnd(head, value);
             break;
         case 3:
             cout << "Enter value to delete: ";

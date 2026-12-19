@@ -1,3 +1,5 @@
+// Experiment No. - 3
+// Aim: Write a program to perform Matrix Multiplication.
 
 #include <iostream>
 using namespace std;
