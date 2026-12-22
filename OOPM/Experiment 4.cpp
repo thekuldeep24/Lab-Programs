@@ -24,17 +24,17 @@ public:
     }
 
     void read() {
-        cout << "Enter Roll no: ";
+        cout << "Enter Roll No.: ";
         cin >> rollno;
 
-        cout << "Enter Student name: ";
+        cout << "Enter Student Name: ";
         cin >> ws;
         getline(cin, name);
     }
 
     void disp() {
-        cout << "\nStudent details" << endl;
-        cout << "Roll no: " << rollno << endl;
+        cout << "\nStudent Details" << endl;
+        cout << "Roll No.: " << rollno << endl;
         cout << "Name: " << name << endl;
     }
 
@@ -52,10 +52,10 @@ int main() {
 
     Student s1;
 
-    cout << "\nEnter first student detail" << endl;
+    cout << "\nEnter first student details:" << endl;
     s1.read();
 
-    cout << "\nFirst student";
+    cout << "\nFirst Student";
     s1.disp();
 
     cout << endl;

@@ -12,13 +12,13 @@ public:
         count++;
         code = count;
     }
-    
+
     void showcode() {
-        cout << "\n Code = " << code;
+        cout << "Code = " << code << endl;
     }
-    
+
     static void showcount() { // Static member function
-        cout << "\n Count = " << count;
+        cout << "Count = " << count << endl;
     }
 };
 
@@ -30,7 +30,6 @@ int main() {
     cout << "Name - Kuldeep" << endl;
     cout << "Enrollment No. - 0832CS251156" << endl;
     cout << "Class - 3rd Sem, Section - C" << endl << endl;
-
 
     item obj1, obj2;
     obj1.showcode();

@@ -18,11 +18,11 @@ public:
 };
 
 void employee::get_details() {
-    cout << "enter employee name: \n";
+    cout << "Enter employee name: ";
     cin >> emp_name;
-    cout << "enter employee Id: \n";
+    cout << "Enter employee ID: ";
     cin >> emp_id;
-    cout << "enter basic salary: \n";
+    cout << "Enter basic salary: ";
     cin >> emp_basic;
 }
 
@@ -33,12 +33,12 @@ void employee::find_net_sal() {
 }
 
 void employee::show_emp_details() {
-    cout << "\n Employee Name = " << emp_name;
-    cout << "\n Employee ID = " << emp_id;
-    cout << "\n Basic Salary = " << emp_basic;
-    cout << "\n DA = " << emp_DA;
-    cout << "\n Income Tax = " << emp_IT;
-    cout << "\n Net Salary = " << net_sal;
+    cout << "\nEmployee Name = " << emp_name << endl;
+    cout << "Employee ID = " << emp_id << endl;
+    cout << "Basic Salary = " << emp_basic << endl;
+    cout << "DA = " << emp_DA << endl;
+    cout << "Income Tax = " << emp_IT << endl;
+    cout << "Net Salary = " << net_sal << endl;
 }
 
 int main() {

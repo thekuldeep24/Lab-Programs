@@ -8,10 +8,10 @@ class base {
 
 public:
     void get() {
-        cout << "enter two values: ";
+        cout << "Enter two values: ";
         cin >> val1 >> val2;
     }
-    
+
     // Friend function declaration
     friend float mean(base ob);
 };
@@ -25,12 +25,11 @@ int main() {
     cout << "Experiment No. 3" << endl;
     cout << "Name - Kuldeep" << endl;
     cout << "Enrollment No. - 0832CS251156" << endl;
-    cout << "Class - 3rd Sem, Section - C" << endl;
-    cout << "\n";
+    cout << "Class - 3rd Sem, Section - C" << endl << endl;
 
     base obj;
     obj.get();
-    cout << "\n mean value is " << mean(obj) << endl;
+    cout << "\nMean value is " << mean(obj) << endl;
 
     return 0;
 }

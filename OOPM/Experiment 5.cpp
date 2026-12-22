@@ -12,11 +12,11 @@ public:
     string des;
 
     void get() {
-        cout << "enter employee no.\n";
+        cout << "Enter employee no.: ";
         cin >> eno;
-        cout << "enter employee name\n";
+        cout << "Enter employee name: ";
         cin >> name;
-        cout << "enter employee designation\n";
+        cout << "Enter employee designation: ";
         cin >> des;
     }
 };
@@ -27,13 +27,13 @@ class salary : public emp {
 
 public:
     void get1() {
-        cout << "enter the basic payment\n";
+        cout << "Enter basic pay: ";
         cin >> bp;
-        cout << "enter the hra\n";
+        cout << "Enter HRA: ";
         cin >> hra;
-        cout << "enter the da\n";
+        cout << "Enter DA: ";
         cin >> da;
-        cout << "enter the pf\n";
+        cout << "Enter PF: ";
         cin >> pf;
     }
 
@@ -42,14 +42,15 @@ public:
     }
 
     void display() {
-        cout << "emp no. " << eno << "\n";
-        cout << "emp name " << name << "\n";
-        cout << "emp designation " << des << "\n";
-        cout << "emp bp " << bp << "\n";
-        cout << "emp hra " << hra << "\n";
-        cout << "emp da " << da << "\n";
-        cout << "emp pf " << pf << "\n";
-        cout << "emp np " << np << "\n";
+        cout << "\nEmployee Details:" << endl;
+        cout << "Emp No.: " << eno << endl;
+        cout << "Emp Name: " << name << endl;
+        cout << "Emp Designation: " << des << endl;
+        cout << "Basic Pay: " << bp << endl;
+        cout << "HRA: " << hra << endl;
+        cout << "DA: " << da << endl;
+        cout << "PF: " << pf << endl;
+        cout << "Net Pay: " << np << endl;
     }
 };
 

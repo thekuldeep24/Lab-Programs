@@ -23,11 +23,11 @@ public:
     }
 
     void calculate() {
-        cout << "\n1. Area of Circle";
-        cout << "\n2. Area of Rectangle";
-        cout << "\n3. Area of Triangle";
-        cout << "\n4. Exit";
-        cout << "\nEnter your choice: ";
+        cout << "1. Area of Circle" << endl;
+        cout << "2. Area of Rectangle" << endl;
+        cout << "3. Area of Triangle" << endl;
+        cout << "4. Exit" << endl;
+        cout << "Enter your choice: ";
         cin >> choice;
 
         switch (choice) {

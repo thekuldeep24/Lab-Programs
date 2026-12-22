@@ -10,9 +10,9 @@ protected:
 
 public:
     void get() {
-        cout << "enter the roll no: " << endl;
+        cout << "Enter the roll no.: ";
         cin >> rno;
-        cout << "enter the two marks: " << endl;
+        cout << "Enter the two marks: ";
         cin >> m1 >> m2;
     }
 };
@@ -24,7 +24,7 @@ protected:
 
 public:
     void getsm() {
-        cout << "\nenter the sport mark: " << "\n";
+        cout << "Enter the sports mark: ";
         cin >> sm;
     }
 };
@@ -37,9 +37,9 @@ public:
     void display() {
         total = m1 + m2 + sm;
         avg = total / 3;
-        cout << "\nroll no: " << rno << "\n";
-        cout << "\ntotal: " << total << "\n";
-        cout << "\naverage: " << avg << "\n";
+        cout << "\nRoll No.: " << rno << endl;
+        cout << "Total: " << total << endl;
+        cout << "Average: " << avg << endl;
     }
 };
 
